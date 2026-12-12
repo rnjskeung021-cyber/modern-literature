@@ -291,7 +291,7 @@ def render_book(book_id):
             st.markdown(scene_card(palette, book['english'], book['name'], book['theme']), unsafe_allow_html=True)
             st.caption(book['author'] + ' · 현대문학')
             st.write(book['intro'])
-            with st.expander('등장인물 알아보기 (내용 일부 포함)'):
+            with st.expander('등장인물 알아보기'):
                 for c in book['characters'].values():
                     st.markdown(f"**{c['symbol']} {c['name']}**")
                     st.write(c['story'])
